@@ -1,4 +1,4 @@
-name: Validate installed host
+name: Validate Installed Host
 
 on:
   workflow_dispatch:
